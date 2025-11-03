@@ -15,7 +15,7 @@ Este proyecto implementa un layout de e-commerce utilizando CSS Grid y Flexbox. 
 
 ## Publicación
 
-El proyecto está disponible en GitHub Pages: [enlace aquí](https://tuusuario.github.io/desafio-layout-ecommerce)
+El proyecto está disponible en GitHub Pages: https://github.com/roanapaulina-arch/desafio-layout-ecommerce
 
 ## Observaciones
 
